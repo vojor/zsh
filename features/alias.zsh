@@ -71,7 +71,7 @@ fi
 # shell function
 smart_alias au "ad_bundle"
 smart_alias pf "proxy_off"
-smart_alias pn "proxy_on"
+smart_alias po "proxy_on"
 smart_alias ui "update_cli"
 
 # 带参数操作 (管道符使用单引号)
